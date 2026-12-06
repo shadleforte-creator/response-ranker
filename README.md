@@ -2,7 +2,7 @@
 
 A small tool for comparing two AI responses side by side. You enter a prompt, paste two responses, pick the better one (or call it a tie) and write a short reason. Every judgement is saved, so you can search it, clean it up and export it.
 
-Live app: ADD-YOUR-LINK-HERE
+Live app: https://response-ranker-2343.streamlit.app/
 
 ![Evaluate page](docs/evaluate.png)
 
@@ -56,6 +56,3 @@ Run the tests with `pytest`.
 | `.streamlit/config.toml` | Theme |
 | `tests/` | pytest tests |
 
-## Possible next steps
-
-Add a second reviewer and measure how often two people agree, add a short guide for what makes a response better, and let users import a batch of prompts from a file.
