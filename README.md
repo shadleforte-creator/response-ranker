@@ -2,7 +2,7 @@
 
 A small tool for comparing two AI responses side by side. You enter a prompt, paste two responses, pick the better one (or call it a tie) and write a short reason. Every judgement is saved, so you can search it, clean it up and export it.
 
-Live app: ADD-YOUR-LINK-HERE
+Live app: https://response-ranker-2343.streamlit.app/
 
 Version 2 adds rubric scoring, a second reviewer and an agreement score.
 
