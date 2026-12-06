@@ -71,3 +71,4 @@ Run the tests with `pytest`.
 | `styles.css` | Custom styling |
 | `.streamlit/config.toml` | Theme |
 | `tests/` | pytest tests |
+| ui.py | HTML pieces for the Stats page |git add .
